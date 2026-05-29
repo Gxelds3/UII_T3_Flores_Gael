@@ -5,10 +5,11 @@
     <meta name="viewport"
           content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
-    <title>Document</title>
+    <title>carrucel</title>
 </head>
 <body>
-
+<header></header>
+<main>
     <img width="200" id="img" src="img/1.jpg">
 <button type="button" id="anterior"><-----</button>
 <button type="button" id="siguiente">-----></button>
@@ -18,11 +19,13 @@
     let imaganes = ["img/1.jpg", "img/2.jpg", "img/3.jpg", "img/4.jpg"];
 
     document.getElementById('siguiente').addEventListener("click", () => {
-        if (indice < 5){}
-        indice++;
+        if (indice < 5){
+            indice++;
+        }
         document.getElementById('img').setAttribute("src",imaganes[indice]);
     });
 </script>
-
+</main>
+<footer></footer>
 </body>
 </html>
